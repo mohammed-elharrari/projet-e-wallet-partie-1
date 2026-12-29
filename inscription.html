@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ILISI Wallet - Créer un compte</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-connexion">
+  <aside class="panneau-marque">
+    <div class="logo logo-clair">
+      <span class="logo-icone">₩</span>
+      <span class="logo-nom">ILISI Wallet</span>
+    </div>
+    <div class="accroche">
+      <h2>Rejoignez<br><span>ILISI Wallet.</span></h2>
+      <p>Créez votre portefeuille en quelques secondes et commencez à déposer, retirer et envoyer de l'argent.</p>
+    </div>
+    <ul class="atouts">
+      <li><span>⚡</span> Compte créé instantanément</li>
+      <li><span>🔒</span> Votre espace personnel</li>
+      <li><span>🌍</span> Solde en MAD, EUR ou USD</li>
+    </ul>
+  </aside>
+
+  <main class="zone-formulaire">
+    <div class="carte-connexion">
+      <div class="logo logo-mobile">
+        <span class="logo-icone">₩</span>
+        <span class="logo-nom">ILISI Wallet</span>
+      </div>
+
+      <h1>Créer un compte</h1>
+      <p class="sous-titre">Remplissez le formulaire pour ouvrir votre portefeuille.</p>
+
+      <div id="form-inscription">
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input id="nom" type="text" placeholder="Votre nom" autocomplete="family-name">
+        </div>
+        <div class="champ">
+          <label for="prenom">Prénom</label>
+          <input id="prenom" type="text" placeholder="Votre prénom" autocomplete="given-name">
+        </div>
+        <div class="champ">
+          <label for="email">Adresse e-mail</label>
+          <div class="saisie">
+            <span class="saisie-icone">✉</span>
+            <input id="email" type="email" placeholder="example@ilisi.ma" autocomplete="username">
+          </div>
+        </div>
+        <div class="champ">
+          <label for="mdp">Mot de passe</label>
+          <div class="saisie">
+            <span class="saisie-icone">🔒</span>
+            <input id="mdp" type="password" placeholder="6 caractères minimum" autocomplete="new-password">
+          </div>
+        </div>
+        <div class="champ">
+          <label for="mdp2">Confirmer le mot de passe</label>
+          <div class="saisie">
+            <span class="saisie-icone">🔒</span>
+            <input id="mdp2" type="password" placeholder="Retapez le mot de passe" autocomplete="new-password">
+          </div>
+        </div>
+
+        <p id="message-erreur" class="message-erreur" role="alert"></p>
+
+        <button id="btn-inscription" type="button" class="btn-principal">Créer mon compte <span>→</span></button>
+      </div>
+
+      <p class="bas-carte">Déjà un compte ? <a href="index.html">Se connecter</a></p>
+      <p class="avertissement"> Projet pédagogique </p>
+    </div>
+  </main>
+  <script src="../Controller/inscription.js" type="module"></script>
+</body>
+</html>
